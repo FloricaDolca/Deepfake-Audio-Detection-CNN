@@ -16,8 +16,7 @@ It uses:
 
 ## 🧠 Model Architecture
 
-The model is a lightweight **2-block CNN** designed for spoof vs. bonafide speech detection,  
-with **L2 regularization** and **dropout** to reduce overfitting.
+The model is a lightweight **2-block CNN** designed for spoof vs. bonafide speech detection, with **L2 regularization** and **dropout** to reduce overfitting.
 
 | Layer | Details |
 |:------|:---------|
@@ -123,8 +122,8 @@ Deepfake-Audio-Detection-CNN/
 ├── checkpoints/               # Saved model weights (best_model.h5)
 ├── logs/                      # Training logs
 │   └── training_log.csv
-├── notebook/                      # Jupyter notebooks for training/evaluation
+├── notebook/                  # Jupyter notebooks for training/evaluation
 │   └── CNN_Deepfake.ipynb            
-└── assets/                   # Plots and visualizations
+└── assets/                    # Plots and visualizations
 
 ```
